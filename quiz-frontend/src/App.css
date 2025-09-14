@@ -1,0 +1,53 @@
+.app {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+input {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.option {
+  background: #eee;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  text-align: left;
+  transition: background 0.3s;
+}
+
+.option:hover {
+  background: #ddd;
+}
+
+.option.correct {
+  background: #c8f7c5; /* green */
+}
+
+.option.wrong {
+  background: #f7c5c5; /* red */
+}
+
+.explanation {
+  margin-top: 15px;
+  padding: 10px;
+  background: #f0f0f0;
+  border-radius: 6px;
+}
